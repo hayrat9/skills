@@ -25,6 +25,7 @@ Every skill lives at `skills/<slug>/SKILL.md`. The file starts with YAML frontma
 | `dataset-to-expert` | [`skills/dataset-to-expert/SKILL.md`](skills/dataset-to-expert/SKILL.md) | Turn a video, article, course, or book into a working AI expert: extract a complete step-by-step dataset, then assemble a master prompt. / Превратить источник в AI-эксперта: полная инструкция из материала, затем мастер-промпт. |
 | `creative-partner-critic` | [`skills/creative-partner-critic/SKILL.md`](skills/creative-partner-critic/SKILL.md) | Develop a raw idea: extract the unique concept (partner), then stress-test it (critic), and record clarity, confidence, and a decision. / Проработать сырую идею: сначала концепция (партнёр), затем жёсткая критика и решение. |
 | `content-machine` | [`skills/content-machine/SKILL.md`](skills/content-machine/SKILL.md) | Turn a note, transcript, or article into Telegram/Threads/Instagram posts or a YouTube script via Ogilvy-style analysis, brief, and format. / Из сырой идеи — посты или YouTube-сценарий: анализ, Большая Идея, бриф, выбранный формат. |
+| `glavred` | [`skills/glavred/SKILL.md`](skills/glavred/SKILL.md) | Bring Russian copy to 10/10 on Glavred (purity + readability) via the glvrd.ru API, remove AI-style traces, and weave in Wordstat SEO keywords without hitting minus-phrases. / Довести русский текст до 10/10 по Главреду, убрать следы ИИ-стиля и вписать SEO-ключи Wordstat, не задевая минус-фразы. |
 
 ## Usage / Использование
 
