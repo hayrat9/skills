@@ -1,0 +1,610 @@
+[
+  {
+    "name": "presentation create uses specialist",
+    "request": {
+      "object": "presentation",
+      "mode": "create",
+      "needs": [
+        "copy",
+        "quality"
+      ]
+    },
+    "expected": {
+      "status": "selected",
+      "lead": "prezi",
+      "supports": [],
+      "target_mutations": true
+    }
+  },
+  {
+    "name": "presentation full audit read only",
+    "request": {
+      "object": "presentation",
+      "mode": "full_audit",
+      "needs": []
+    },
+    "expected": {
+      "lead": "prezi",
+      "supports": [
+        "bureau-layout"
+      ],
+      "target_mutations": false,
+      "write_intent": false
+    }
+  },
+  {
+    "name": "presentation specialist is not used for website",
+    "request": {
+      "object": "website",
+      "mode": "audit",
+      "needs": [
+        "copy"
+      ]
+    },
+    "expected": {
+      "excluded": [
+        "prezi"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "presentation unavailable does not auto-substitute",
+    "request": {
+      "object": "presentation",
+      "mode": "audit",
+      "needs": [],
+      "available": [
+        "glavred",
+        "imagegen"
+      ]
+    },
+    "expected": {
+      "status": "no_match",
+      "lead": null,
+      "unavailable": [
+        "prezi"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "new commercial website",
+    "request": {
+      "object": "website",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "web-balash-ui-site-design",
+      "supports": [
+        "nng-ux"
+      ],
+      "target_mutations": true
+    }
+  },
+  {
+    "name": "new visual direction",
+    "request": {
+      "object": "website",
+      "mode": "create",
+      "needs": [
+        "visual_direction"
+      ]
+    },
+    "expected": {
+      "lead": "hallmark",
+      "supports": [
+        "web-balash-ui-site-design",
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "existing site no hidden redesign",
+    "request": {
+      "object": "website",
+      "mode": "refine",
+      "existing": true,
+      "needs": [
+        "visual_direction"
+      ]
+    },
+    "expected": {
+      "lead": "web-balash-ui-site-design",
+      "excluded": [
+        "hallmark"
+      ]
+    }
+  },
+  {
+    "name": "preserve identity",
+    "request": {
+      "object": "website",
+      "mode": "redesign",
+      "existing": true,
+      "identity_locked": true,
+      "hallmark_redesign_explicit": true,
+      "needs": [
+        "visual_direction"
+      ]
+    },
+    "expected": {
+      "excluded": [
+        "hallmark"
+      ]
+    }
+  },
+  {
+    "name": "explicit Hallmark redesign",
+    "request": {
+      "object": "website",
+      "mode": "redesign",
+      "existing": true,
+      "hallmark_redesign_explicit": true,
+      "needs": [
+        "visual_direction"
+      ],
+      "explicit_skill": "hallmark"
+    },
+    "expected": {
+      "lead": "hallmark",
+      "supports": [
+        "web-balash-ui-site-design",
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "dashboard quality",
+    "request": {
+      "object": "app",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "lead": "impeccable",
+      "supports": []
+    }
+  },
+  {
+    "name": "interactive component",
+    "request": {
+      "object": "component",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "lead": "emil-design-eng"
+    }
+  },
+  {
+    "name": "gesture sheet",
+    "request": {
+      "object": "component",
+      "mode": "refine",
+      "needs": [
+        "gestures"
+      ]
+    },
+    "expected": {
+      "lead": "apple-design",
+      "excluded": [
+        "emil-design-eng",
+        "motion-studio"
+      ]
+    }
+  },
+  {
+    "name": "technical diagram",
+    "request": {
+      "object": "diagram",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "anatomy"
+    }
+  },
+  {
+    "name": "ordinary picture",
+    "request": {
+      "object": "raster",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "imagegen",
+      "excluded": [
+        "claude-drawing-skill"
+      ]
+    }
+  },
+  {
+    "name": "explicit code drawing",
+    "request": {
+      "object": "raster",
+      "mode": "create",
+      "needs": [
+        "code_drawing"
+      ]
+    },
+    "expected": {
+      "lead": "claude-drawing-skill",
+      "excluded": [
+        "imagegen"
+      ]
+    }
+  },
+  {
+    "name": "video delegates to existing router",
+    "request": {
+      "object": "video",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "motion-studio",
+      "supports": []
+    }
+  },
+  {
+    "name": "explicit procedural film",
+    "request": {
+      "object": "video",
+      "mode": "create",
+      "needs": [
+        "procedural_film"
+      ]
+    },
+    "expected": {
+      "lead": "procedural-film-atlas",
+      "excluded": [
+        "motion-studio"
+      ]
+    }
+  },
+  {
+    "name": "scroll story",
+    "request": {
+      "object": "scroll_story",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "scrollfilm"
+    }
+  },
+  {
+    "name": "metric print grid",
+    "request": {
+      "object": "document",
+      "mode": "create",
+      "needs": [
+        "print_grid"
+      ]
+    },
+    "expected": {
+      "lead": "handwriting-print-grid-pdf",
+      "excluded": [
+        "hallmark",
+        "web-balash-ui-site-design"
+      ]
+    }
+  },
+  {
+    "name": "vector plan",
+    "request": {
+      "object": "document",
+      "mode": "refine",
+      "needs": [
+        "vector_plan"
+      ]
+    },
+    "expected": {
+      "lead": "siteplan-vector-tracing"
+    }
+  },
+  {
+    "name": "plain document gap",
+    "request": {
+      "object": "document",
+      "mode": "plan",
+      "needs": []
+    },
+    "expected": {
+      "status": "no_match",
+      "lead": null
+    }
+  },
+  {
+    "name": "reading surface",
+    "request": {
+      "object": "reading_ui",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "lead": "impeccable"
+    }
+  },
+  {
+    "name": "backend excluded",
+    "request": {
+      "object": "backend",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "status": "out_of_scope",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "missing object",
+    "request": {
+      "mode": "create"
+    },
+    "expected": {
+      "status": "needs_classification",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "full audit covers UI",
+    "request": {
+      "object": "website",
+      "mode": "full_audit",
+      "existing": true,
+      "needs": [
+        "interaction",
+        "raster_assets",
+        "video"
+      ]
+    },
+    "expected": {
+      "lead": "web-balash-ui-site-design",
+      "supports": [
+        "impeccable",
+        "emil-design-eng",
+        "bureau-layout",
+        "nng-ux"
+      ],
+      "excluded": [
+        "hallmark",
+        "imagegen",
+        "motion-studio"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "UI audit no write",
+    "request": {
+      "object": "component",
+      "mode": "audit",
+      "needs": [
+        "gestures"
+      ]
+    },
+    "expected": {
+      "lead": "apple-design",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "image audit no generator",
+    "request": {
+      "object": "raster",
+      "mode": "full_audit",
+      "needs": []
+    },
+    "expected": {
+      "status": "no_match",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "explicit conflicting style",
+    "request": {
+      "object": "website",
+      "mode": "redesign",
+      "existing": true,
+      "identity_locked": true,
+      "needs": [
+        "visual_direction"
+      ],
+      "explicit_skill": "hallmark"
+    },
+    "expected": {
+      "status": "scope_conflict",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "unknown dimension",
+    "request": {
+      "object": "website",
+      "mode": "create",
+      "needs": [
+        "imaginary"
+      ]
+    },
+    "expected": {
+      "status": "needs_classification",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "unavailable primary",
+    "request": {
+      "object": "app",
+      "mode": "create",
+      "needs": [],
+      "available": []
+    },
+    "expected": {
+      "status": "no_match",
+      "unavailable": [
+        "impeccable",
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "plan remains plan",
+    "request": {
+      "object": "website",
+      "mode": "plan",
+      "needs": [
+        "visual_direction"
+      ]
+    },
+    "expected": {
+      "lead": "hallmark",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "NNG direct UX audit",
+    "request": {
+      "object": "app",
+      "mode": "audit",
+      "explicit_skill": "nng-ux",
+      "needs": [
+        "ux_review"
+      ],
+      "existing": true
+    },
+    "expected": {
+      "lead": "nng-ux",
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "NNG new app integration",
+    "request": {
+      "object": "app",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "impeccable",
+      "supports": [
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "NNG component full audit",
+    "request": {
+      "object": "component",
+      "mode": "full_audit",
+      "needs": []
+    },
+    "expected": {
+      "lead": "emil-design-eng",
+      "supports": [
+        "impeccable",
+        "bureau-layout",
+        "nng-ux"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "NNG not a raster generator",
+    "request": {
+      "object": "raster",
+      "mode": "create",
+      "needs": []
+    },
+    "expected": {
+      "lead": "imagegen",
+      "excluded": [
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "NNG only affected UX scenario on refine",
+    "request": {
+      "object": "website",
+      "mode": "refine",
+      "needs": [
+        "ux_review"
+      ],
+      "existing": true
+    },
+    "expected": {
+      "lead": "web-balash-ui-site-design",
+      "supports": [
+        "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "bureau-layout joins dashboard layout audit",
+    "request": {
+      "object": "app",
+      "mode": "audit",
+      "needs": [
+        "layout"
+      ],
+      "existing": true
+    },
+    "expected": {
+      "lead": "impeccable",
+      "supports": [
+        "bureau-layout",
+        "nng-ux"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout joins presentation layout check",
+    "request": {
+      "object": "presentation",
+      "mode": "audit",
+      "needs": [
+        "layout"
+      ]
+    },
+    "expected": {
+      "lead": "prezi",
+      "supports": [
+        "bureau-layout"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout joins full audit of tables and charts",
+    "request": {
+      "object": "document",
+      "mode": "full_audit",
+      "needs": []
+    },
+    "expected": {
+      "status": "selected",
+      "lead": "bureau-layout",
+      "supports": [],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout not forced into plain app refine",
+    "request": {
+      "object": "app",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "lead": "impeccable",
+      "excluded": [
+        "bureau-layout"
+      ]
+    }
+  }
+]
