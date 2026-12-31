@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-31",
   "objects": [
     "website",
     "app",
@@ -40,11 +40,12 @@
     "vector_plan",
     "print_grid",
     "ink_logo",
-    "ux_review"
+    "ux_review",
+    "layout"
   ],
   "skills": [
     {
-      "name": "preza",
+      "name": "prezi",
       "role": "Сценарий, композиция и приёмка презентации",
       "group": "presentation",
       "rules": [
@@ -57,7 +58,7 @@
       ],
       "support": false,
       "limitations": "Дек для выступления и самостоятельный файл — разные выдачи. Аудит без правок; носитель, доказательства и источники проверяются. Не запускает общий #design повторно.",
-      "load": "skill_view(name=\"preza\")"
+      "load": "skill_view(name=\"prezi\")"
     },
     {
       "name": "web-balash-ui-site-design",
@@ -517,6 +518,31 @@
       "support": true,
       "limitations": "Наш синтез публичных статей NN/G, не официальный навык организации и не отдельный визуальный стиль. Экспертный аудит не равен тесту с реальными пользователями. Материалы едины с #design; аудит без правок.",
       "load": "skill_view(name=\"nng-ux\")"
+    },
+    {
+      "name": "bureau-layout",
+      "role": "Модульная вёрстка, таблицы, графики и дашборды",
+      "group": "layout",
+      "rules": [
+        {
+          "objects": [
+            "website",
+            "app",
+            "component",
+            "reading_ui",
+            "document",
+            "presentation"
+          ],
+          "priority": 50,
+          "needs_any": [
+            "layout"
+          ],
+          "full_audit": true
+        }
+      ],
+      "support": true,
+      "limitations": "Основы Бюро Горбунова и принципы Тафти: модульность, близость, поля, таблицы и честность данных. Проверка вёрстки, не отдельный визуальный стиль; аудит без правок, если правки не поручены.",
+      "load": "skill_view(name=\"bureau-layout\")"
     }
   ]
 }

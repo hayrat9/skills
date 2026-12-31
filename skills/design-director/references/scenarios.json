@@ -11,7 +11,7 @@
     },
     "expected": {
       "status": "selected",
-      "lead": "preza",
+      "lead": "prezi",
       "supports": [],
       "target_mutations": true
     }
@@ -24,8 +24,10 @@
       "needs": []
     },
     "expected": {
-      "lead": "preza",
-      "supports": [],
+      "lead": "prezi",
+      "supports": [
+        "bureau-layout"
+      ],
       "target_mutations": false,
       "write_intent": false
     }
@@ -41,7 +43,7 @@
     },
     "expected": {
       "excluded": [
-        "preza"
+        "prezi"
       ],
       "target_mutations": false
     }
@@ -61,7 +63,7 @@
       "status": "no_match",
       "lead": null,
       "unavailable": [
-        "preza"
+        "prezi"
       ],
       "target_mutations": false
     }
@@ -365,6 +367,7 @@
       "supports": [
         "impeccable",
         "emil-design-eng",
+        "bureau-layout",
         "nng-ux"
       ],
       "excluded": [
@@ -503,6 +506,7 @@
       "lead": "emil-design-eng",
       "supports": [
         "impeccable",
+        "bureau-layout",
         "nng-ux"
       ],
       "target_mutations": false
@@ -536,6 +540,70 @@
       "lead": "web-balash-ui-site-design",
       "supports": [
         "nng-ux"
+      ]
+    }
+  },
+  {
+    "name": "bureau-layout joins dashboard layout audit",
+    "request": {
+      "object": "app",
+      "mode": "audit",
+      "needs": [
+        "layout"
+      ],
+      "existing": true
+    },
+    "expected": {
+      "lead": "impeccable",
+      "supports": [
+        "bureau-layout",
+        "nng-ux"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout joins presentation layout check",
+    "request": {
+      "object": "presentation",
+      "mode": "audit",
+      "needs": [
+        "layout"
+      ]
+    },
+    "expected": {
+      "lead": "prezi",
+      "supports": [
+        "bureau-layout"
+      ],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout joins full audit of tables and charts",
+    "request": {
+      "object": "document",
+      "mode": "full_audit",
+      "needs": []
+    },
+    "expected": {
+      "status": "selected",
+      "lead": "bureau-layout",
+      "supports": [],
+      "target_mutations": false
+    }
+  },
+  {
+    "name": "bureau-layout not forced into plain app refine",
+    "request": {
+      "object": "app",
+      "mode": "refine",
+      "needs": []
+    },
+    "expected": {
+      "lead": "impeccable",
+      "excluded": [
+        "bureau-layout"
       ]
     }
   }
