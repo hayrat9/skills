@@ -35,6 +35,21 @@ Every skill lives at `skills/<slug>/SKILL.md`. The file starts with YAML frontma
 | `sheets-apps-script` | [`skills/sheets-apps-script/SKILL.md`](skills/sheets-apps-script/SKILL.md) | Small serverless systems on Google Sheets + Apps Script, optionally with a Telegram bot and an LLM: trackers, budgets, registries, CRMs, quick MVPs. / Небольшие системы без сервера на Google Таблицах и Apps Script, при необходимости с Telegram-ботом и LLM. |
 | `voiceover-script` | [`skills/voiceover-script/SKILL.md`](skills/voiceover-script/SKILL.md) | Write or edit a voiceover script for a presentation, video, reel, or demo before TTS or recording: sync with the screen, timing, and ease of pronunciation. / Дикторский текст для презентации, ролика или демо перед синтезом речи: синхрон с экраном, хронометраж, произношение. |
 | `youtube-takeaways` | [`skills/youtube-takeaways/SKILL.md`](skills/youtube-takeaways/SKILL.md) | Watch a public YouTube video for the user: metadata and transcript, breakdown by chapters with timestamp links, arguments, counterarguments, and evidence rating. / Разбор публичного YouTube-видео: расшифровка, выводы по главам с таймкодами, аргументы и оценка доказательств. |
+| `apple-design` | [`skills/apple-design/SKILL.md`](skills/apple-design/SKILL.md) | Apple Design from Emil Kowalski's skill set (#apple-ui): gestures, inertia, springs, interruptible transitions, responsiveness. MIT, upstream included. / Apple Design из набора Emil Kowalski (#apple-ui): жесты, инерция, springs, прерываемые переходы, отзывчивость. MIT, оригинал включён. |
+| `design-director` | [`skills/design-director/SKILL.md`](skills/design-director/SKILL.md) | Design director (#design): picks and coordinates design skills for a site, UI, visual, or document; full audit from every applicable side without edits. / Дизайн-директор (#design): выбирает и координирует дизайн-навыки для сайта, интерфейса, визуала или документа; полный аудит без правок. |
+| `emil-design-eng` | [`skills/emil-design-eng/SKILL.md`](skills/emil-design-eng/SKILL.md) | Design engineering by Emil Kowalski (#kowalski): component behavior, press/hover, tooltips, purposeful animation, timing, details. MIT, upstream included. / Инженерная полировка UI по Emil Kowalski (#kowalski): поведение компонентов, отклик, анимации, тайминги, детали. MIT, оригинал включён. |
+| `hallmark` | [`skills/hallmark/SKILL.md`](skills/hallmark/SKILL.md) | Hallmark (#hallmark): distinctive design for new sites and pages, 50 visual themes, composition from real material, tokens and sloplint; audit without changes. MIT, upstream included. / Hallmark (#hallmark): выразительный дизайн новых сайтов, 50 тем, композиция от реальных материалов, sloplint; аудит без изменений. MIT, оригинал включён. |
+| `impeccable` | [`skills/impeccable/SKILL.md`](skills/impeccable/SKILL.md) | Impeccable (#impeccable): design and improve UI with shape, critique, audit, polish, harden; typography, responsiveness, states, design system. Apache-2.0, upstream included. / Impeccable (#impeccable): проектирование и улучшение UI: иерархия, типографика, адаптивность, состояния, дизайн-система. Apache-2.0, оригинал включён. |
+
+## Design skills / Дизайн-навыки
+
+`auditdesign` and `design-director` also name three skills that are not published here because they retell third-party material without a redistribution license: `nng-ux` (articles of Nielsen Norman Group, https://www.nngroup.com/articles/), `bureau-layout` (Bureau Gorbunov course and Edward Tufte's book) and `web-balash-ui-site-design` (public posts of @web_balash). Where they are mentioned, they are marked as external with a link to the source.
+
+`auditdesign` и `design-director` также называют три навыка, которые здесь не опубликованы, потому что пересказывают чужие материалы без лицензии на распространение: `nng-ux` (статьи Nielsen Norman Group, https://www.nngroup.com/articles/), `bureau-layout` (курс Бюро Горбунова и книга Эдварда Тафти) и `web-balash-ui-site-design` (публичные материалы @web_balash). В тексте они помечены как внешние, со ссылкой на первоисточник.
+
+Third-party skills keep their upstream license and attribution in `LICENSE` and `NOTICE.md` inside the skill folder.
+
+Сторонние навыки сохраняют лицензию и атрибуцию первоисточника в `LICENSE` и `NOTICE.md` внутри папки навыка.
 
 ## Usage / Использование
 

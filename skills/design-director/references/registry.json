@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "objects": [
+    "website",
+    "app",
+    "component",
+    "diagram",
+    "raster",
+    "video",
+    "scroll_story",
+    "document",
+    "brand",
+    "backend",
+    "reading_ui",
+    "presentation"
+  ],
+  "modes": [
+    "plan",
+    "create",
+    "refine",
+    "redesign",
+    "audit",
+    "full_audit"
+  ],
+  "needs": [
+    "quality",
+    "interaction",
+    "gestures",
+    "visual_direction",
+    "technical_diagram",
+    "raster_assets",
+    "video",
+    "procedural_film",
+    "code_drawing",
+    "scroll_story",
+    "3d_button",
+    "copy",
+    "education_references",
+    "vector_plan",
+    "print_grid",
+    "ink_logo",
+    "ux_review"
+  ],
+  "skills": [
+    {
+      "name": "preza",
+      "role": "Сценарий, композиция и приёмка презентации",
+      "group": "presentation",
+      "rules": [
+        {
+          "objects": [
+            "presentation"
+          ],
+          "priority": 95
+        }
+      ],
+      "support": false,
+      "limitations": "Дек для выступления и самостоятельный файл — разные выдачи. Аудит без правок; носитель, доказательства и источники проверяются. Не запускает общий #design повторно.",
+      "load": "skill_view(name=\"preza\")"
+    },
+    {
+      "name": "web-balash-ui-site-design",
+      "role": "Смысл и путь к действию",
+      "group": "purpose",
+      "rules": [
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 80
+        }
+      ],
+      "support": true,
+      "limitations": "Оффер, реальное доверие, мобильный путь к заявке; обязателен при заметном изменении коммерческого сайта.",
+      "load": "skill_view(name=\"web-balash-ui-site-design\")"
+    },
+    {
+      "name": "impeccable",
+      "role": "Целостность и устойчивость UI",
+      "group": "ui-quality",
+      "rules": [
+        {
+          "objects": [
+            "app",
+            "reading_ui"
+          ],
+          "priority": 90
+        },
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 65,
+          "needs_any": [
+            "quality"
+          ],
+          "full_audit": true
+        },
+        {
+          "objects": [
+            "component"
+          ],
+          "priority": 65,
+          "needs_any": [
+            "quality"
+          ],
+          "full_audit": true
+        }
+      ],
+      "support": true,
+      "limitations": "UI-процесс, типографика, responsive, формы и состояния; engine/live/hooks не предполагаются установленными.",
+      "load": "skill_view(name=\"impeccable\")"
+    },
+    {
+      "name": "emil-design-eng",
+      "role": "Поведение компонентов",
+      "group": "ui-behavior",
+      "rules": [
+        {
+          "objects": [
+            "component"
+          ],
+          "priority": 80
+        },
+        {
+          "objects": [
+            "website",
+            "app"
+          ],
+          "priority": 60,
+          "needs_any": [
+            "interaction"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Отклик, press/hover, tooltip/popover. Не превращать рабочий экран в проморолик.",
+      "load": "skill_view(name=\"emil-design-eng\")"
+    },
+    {
+      "name": "apple-design",
+      "role": "Жесты и инерция",
+      "group": "ui-behavior",
+      "rules": [
+        {
+          "objects": [
+            "component",
+            "app",
+            "website"
+          ],
+          "priority": 100,
+          "needs_any": [
+            "gestures"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Перенос скорости, springs, прерывание; pointercancel, клавиатура и reduced motion.",
+      "load": "skill_view(name=\"apple-design\")"
+    },
+    {
+      "name": "hallmark",
+      "role": "Визуальный характер",
+      "group": "visual-direction",
+      "rules": [
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 110,
+          "needs_any": [
+            "visual_direction"
+          ],
+          "modes": [
+            "create",
+            "plan",
+            "redesign"
+          ],
+          "guard": "hallmark"
+        }
+      ],
+      "support": false,
+      "limitations": "Существующий сайт: только явно выбранный Hallmark redesign; locked identity сохраняется.",
+      "load": "skill_view(name=\"hallmark\")"
+    },
+    {
+      "name": "anatomy",
+      "role": "Интерактивная техническая схема",
+      "group": "diagram",
+      "rules": [
+        {
+          "objects": [
+            "diagram"
+          ],
+          "priority": 100
+        },
+        {
+          "objects": [
+            "website",
+            "document"
+          ],
+          "priority": 70,
+          "needs_any": [
+            "technical_diagram"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "SVG/HTML-геометрия, разрезы и пояснения. Не замена произвольной фотографии.",
+      "load": "skill_view(name=\"anatomy\")"
+    },
+    {
+      "name": "imagegen",
+      "role": "Растровые материалы",
+      "group": "raster",
+      "rules": [
+        {
+          "objects": [
+            "raster"
+          ],
+          "priority": 100,
+          "modes": [
+            "plan",
+            "create",
+            "refine",
+            "redesign"
+          ]
+        },
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 55,
+          "needs_any": [
+            "raster_assets"
+          ],
+          "modes": [
+            "plan",
+            "create",
+            "refine",
+            "redesign"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Только встроенный image_gen; сохранять исходное изображение, если оно не объект правки. Audit не запускает генерацию.",
+      "load": "skill_view(name=\"imagegen\")"
+    },
+    {
+      "name": "motion-studio",
+      "role": "Выбор производства ролика",
+      "group": "video",
+      "rules": [
+        {
+          "objects": [
+            "video"
+          ],
+          "priority": 90
+        },
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 55,
+          "needs_any": [
+            "video"
+          ],
+          "modes": [
+            "create",
+            "refine",
+            "redesign"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Передать выбор способа производства Motion Studio: он учитывает Bang/Huashu/Drawing/Vox, #film, #scrollfilm, #anatomy и новых подходящих кандидатов из свежего каталога. Выполнять один выбранный pipeline; не создавать цикл вызовов маршрутизаторов.",
+      "load": "skill_view(name=\"motion-studio\")"
+    },
+    {
+      "name": "procedural-film-atlas",
+      "role": "Процедурный JS-фильм",
+      "group": "video",
+      "rules": [
+        {
+          "objects": [
+            "video"
+          ],
+          "priority": 115,
+          "needs_any": [
+            "procedural_film"
+          ]
+        }
+      ],
+      "support": false,
+      "limitations": "По явному выбору procedural film/ретро; сохранить #film, не подменять другим renderer.",
+      "load": "skill_view(name=\"procedural-film-atlas\")"
+    },
+    {
+      "name": "claude-drawing-skill",
+      "role": "Явное рисование кодом",
+      "group": "raster",
+      "rules": [
+        {
+          "objects": [
+            "raster"
+          ],
+          "priority": 120,
+          "needs_any": [
+            "code_drawing"
+          ],
+          "modes": [
+            "plan",
+            "create",
+            "refine",
+            "redesign"
+          ]
+        }
+      ],
+      "support": false,
+      "limitations": "Только явно выбранный метод кодом. Обычные изображения ведёт image_gen.",
+      "load": "skill_view(name=\"claude-drawing-skill\")"
+    },
+    {
+      "name": "scrollfilm",
+      "role": "История прокруткой",
+      "group": "scroll",
+      "rules": [
+        {
+          "objects": [
+            "scroll_story"
+          ],
+          "priority": 100
+        },
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 70,
+          "needs_any": [
+            "scroll_story"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Blender/GLB, playback по scroll; fallback/reduced motion и реальные зависимости проверяются отдельно.",
+      "load": "skill_view(name=\"scrollfilm\")"
+    },
+    {
+      "name": "buttons",
+      "role": "Объёмная кнопка-ассет",
+      "group": "asset-detail",
+      "rules": [
+        {
+          "objects": [
+            "component",
+            "website"
+          ],
+          "priority": 55,
+          "needs_any": [
+            "3d_button"
+          ],
+          "modes": [
+            "create",
+            "refine",
+            "redesign",
+            "plan"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Запрос на дорогую/металлическую 3D-кнопку; доступность и семантика кнопки остаются у UI.",
+      "load": "skill_view(name=\"buttons\")"
+    },
+    {
+      "name": "glavred",
+      "role": "Редактура текста",
+      "group": "copy",
+      "rules": [
+        {
+          "objects": [
+            "website",
+            "app",
+            "document"
+          ],
+          "priority": 50,
+          "needs_any": [
+            "copy"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Только при потребности в редактуре; реальный API score не выдумывать, факты и SEO-минусы сохранять.",
+      "load": "skill_view(name=\"glavred\")"
+    },
+    {
+      "name": "education-service-design-research",
+      "role": "Референсы образовательной услуги",
+      "group": "research",
+      "rules": [
+        {
+          "objects": [
+            "website"
+          ],
+          "priority": 55,
+          "needs_any": [
+            "education_references"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Точечный сбор референсов под образовательный оффер, не универсальный стиль для всех отраслей.",
+      "load": "skill_view(name=\"education-service-design-research\")"
+    },
+    {
+      "name": "siteplan-vector-tracing",
+      "role": "Точная векторная обводка карты",
+      "group": "precision-document",
+      "rules": [
+        {
+          "objects": [
+            "document"
+          ],
+          "priority": 110,
+          "needs_any": [
+            "vector_plan"
+          ]
+        }
+      ],
+      "support": false,
+      "limitations": "Геометрия и экспликация по предоставленному референсу; не генерация новой карты из головы.",
+      "load": "skill_view(name=\"siteplan-vector-tracing\")"
+    },
+    {
+      "name": "handwriting-print-grid-pdf",
+      "role": "Точная печатная разлиновка",
+      "group": "precision-document",
+      "rules": [
+        {
+          "objects": [
+            "document"
+          ],
+          "priority": 110,
+          "needs_any": [
+            "print_grid"
+          ]
+        }
+      ],
+      "support": false,
+      "limitations": "Метрические размеры, внутренние линии/точки и печать A4; не применять UI-темы к PDF.",
+      "load": "skill_view(name=\"handwriting-print-grid-pdf\")"
+    },
+    {
+      "name": "blender-wet-ink-logo",
+      "role": "Объёмный рукописный знак",
+      "group": "brand",
+      "rules": [
+        {
+          "objects": [
+            "brand"
+          ],
+          "priority": 110,
+          "needs_any": [
+            "ink_logo"
+          ]
+        }
+      ],
+      "support": false,
+      "limitations": "Специальный процесс по предоставленной рукописной букве, не универсальная разработка айдентики.",
+      "load": "skill_view(name=\"blender-wet-ink-logo\")"
+    },
+    {
+      "name": "nng-ux",
+      "role": "Пользовательские сценарии и UX-приёмка NN/G",
+      "group": "ux-method",
+      "rules": [
+        {
+          "objects": [
+            "website",
+            "app",
+            "reading_ui"
+          ],
+          "priority": 50,
+          "modes": [
+            "plan",
+            "create",
+            "redesign",
+            "audit",
+            "full_audit"
+          ]
+        },
+        {
+          "objects": [
+            "website",
+            "app",
+            "reading_ui",
+            "component"
+          ],
+          "priority": 50,
+          "needs_any": [
+            "ux_review",
+            "quality",
+            "interaction",
+            "gestures"
+          ],
+          "full_audit": true,
+          "modes": [
+            "refine",
+            "audit",
+            "full_audit",
+            "plan",
+            "create",
+            "redesign"
+          ]
+        }
+      ],
+      "support": true,
+      "limitations": "Наш синтез публичных статей NN/G, не официальный навык организации и не отдельный визуальный стиль. Экспертный аудит не равен тесту с реальными пользователями. Материалы едины с #design; аудит без правок.",
+      "load": "skill_view(name=\"nng-ux\")"
+    }
+  ]
+}
